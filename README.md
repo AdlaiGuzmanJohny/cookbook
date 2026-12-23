@@ -4,5 +4,7 @@ A static website: no build step and no server code. Upload this folder to any st
 
 - `recipes.js` holds every recipe. Copy a block to add one, and give it a unique `id`.
 - `video` takes a YouTube link, or a file in this folder such as `videos/soup.mp4`.
+- `baking.js` holds the baking skills and draws the skill tree. A recipe joins it by listing `skills`, and shows on the Baking page if it has a `dessert` type.
+- After changing a file, raise the `?v=` number in `index.html` so browsers fetch the new copy.
 - YouTube videos play only when the site is on a web address, not when `index.html` is opened from a folder.
 - Preview on a computer: run `python3 -m http.server`, then open http://localhost:8000

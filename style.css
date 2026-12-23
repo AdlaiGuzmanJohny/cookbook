@@ -50,3 +50,23 @@ button[aria-pressed=true]{background:var(--ink);color:#fff}
 footer{padding:48px 0 32px;font-size:14px}
 @media(max-width:480px){.row{display:block}.row>span{display:block;padding:0 0 6px}}
 @media print{.top,.back,.serves button,.vid,footer{display:none}}
+
+.top .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+nav{display:flex;gap:4px}nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}nav a[aria-current]{background:var(--ink);color:#fff}
+.bakehero{background:#f5c9d8;padding:28px 0 32px}.bakehero p{margin:10px 0 0;font-size:18px}
+.skills{padding-top:8px}.progress{margin:0;font-weight:600}
+.tree{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 56px;margin-top:18px}
+.lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.lines path{fill:none;stroke:#cdbcd1;stroke-width:2}.lines path.hot{stroke:#c2185b;stroke-width:4}
+.level{position:relative;display:flex;flex-direction:column}.nodes{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:14px;margin-top:12px}
+.node{display:flex;flex-direction:column;align-items:flex-start;text-align:left;width:100%;padding:10px 14px;font-weight:400;font-size:15px;line-height:1.35}
+.node strong{font-weight:600;font-size:16px}.node .needs{display:none}
+.node.locked{background:#eee7f0;border-style:dashed}.node.next{background:var(--yellow)}.node.learned,.node.learned[aria-pressed=true]{background:#b9e3c6;color:var(--ink)}
+.node[aria-pressed=true]{color:var(--ink);box-shadow:0 0 0 4px #c2185b}.node.next[aria-pressed=true]{background:var(--yellow)}.node.locked[aria-pressed=true]{background:#eee7f0}
+.panel{margin-top:24px;padding:24px;border-radius:16px;background:var(--mist);display:grid;grid-template-columns:2fr 1fr;gap:16px 40px;scroll-margin:16px}
+.panel h3{font-size:24px}.panel h4{margin:4px 0 0;font-size:16px}.panel p{max-width:62ch}.wait{font-weight:600}
+.uses{margin:8px 0 0;padding:0;list-style:none}.uses a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.wide .uses{display:flex;flex-wrap:wrap;gap:0 24px}
+.shelves{margin-top:44px}.shelves>div>.row{margin-top:16px}.big{font-size:24px}
+@media(max-width:900px){.lines{display:none}.tree{grid-template-columns:minmax(0,1fr);gap:24px}.nodes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr))}.node .needs{display:block;font-size:14px}.panel{grid-template-columns:minmax(0,1fr)}}

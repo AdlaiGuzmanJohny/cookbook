@@ -163,7 +163,8 @@ window.RECIPES = [
       "#a583b5",
       "#f0b84a",
       "#fff3dc"
-    ]
+    ],
+    "dessert": "No-bake desserts"
   },
   {
     "id": "chicken-yam-and-goji-soup",
@@ -426,7 +427,8 @@ window.RECIPES = [
       "#7a4a32",
       "#fff3dc",
       "#4a2a1c"
-    ]
+    ],
+    "dessert": "No-bake desserts"
   },
   {
     "id": "crepes",
@@ -459,7 +461,8 @@ window.RECIPES = [
       "#efc677",
       "#fff3c4",
       "#d8432b"
-    ]
+    ],
+    "dessert": "No-bake desserts"
   },
   {
     "id": "japanese-vegetable-soup",
@@ -501,6 +504,392 @@ window.RECIPES = [
       "#e98a3a",
       "#f7d774",
       "#6fa544"
+    ]
+  },
+  {
+    "id": "chocolate-chip-cookies",
+    "name": "Chocolate chip cookies",
+    "cuisine": "Western",
+    "style": "American",
+    "dish": "Bakes",
+    "meal": "Dessert",
+    "dessert": "Cookies",
+    "prep": 15,
+    "cook": 12,
+    "serves": 16,
+    "makes": true,
+    "video": "",
+    "note": "Sample recipe, not test-baked yet. Temperatures are for a conventional oven.",
+    "skills": [
+      "measure",
+      "cream"
+    ],
+    "ingredients": [
+      "120 g soft butter",
+      "100 g brown sugar",
+      "60 g caster sugar",
+      "1 egg",
+      "1 tsp vanilla extract",
+      "180 g plain flour",
+      "1/2 tsp baking soda",
+      "1/4 tsp salt",
+      "170 g chocolate chips"
+    ],
+    "steps": [
+      "Heat the oven to 180°C and line two trays.",
+      "Cream the butter with both sugars until pale, then beat in the egg and vanilla.",
+      "Stir in the flour, baking soda and salt until just combined, then add the chocolate chips.",
+      "Place spoonfuls well apart on the trays.",
+      "Bake for 10 to 12 minutes, until the edges are golden and the middles still look soft. Cool on the tray for 10 minutes."
+    ],
+    "colours": [
+      "#ffd9a0",
+      "#d9a05b",
+      "#5a3423",
+      "#7a4a32"
+    ]
+  },
+  {
+    "id": "iced-sugar-cookies",
+    "name": "Iced sugar cookies",
+    "cuisine": "Western",
+    "style": "American",
+    "dish": "Bakes",
+    "meal": "Dessert",
+    "dessert": "Cookies",
+    "prep": 60,
+    "cook": 10,
+    "serves": 20,
+    "makes": true,
+    "video": "",
+    "note": "Sample recipe, not test-baked yet. Temperatures are for a conventional oven.",
+    "skills": [
+      "cream",
+      "roll",
+      "piping",
+      "royal",
+      "decorate"
+    ],
+    "ingredients": [
+      "115 g soft butter",
+      "100 g caster sugar",
+      "1 egg",
+      "1 tsp vanilla extract",
+      "220 g plain flour",
+      "1/4 tsp salt",
+      "200 g icing sugar",
+      "30 g pasteurised egg white",
+      "Food colouring"
+    ],
+    "steps": [
+      "Cream the butter and caster sugar, then beat in the egg and vanilla.",
+      "Mix in the flour and salt to make a dough. Flatten it, wrap it and chill for 30 minutes.",
+      "Heat the oven to 175°C. Roll the dough 5 mm thick and cut out shapes.",
+      "Bake for about 10 minutes, until the edges just start to colour. Cool completely.",
+      "Whisk the icing sugar into the egg white until smooth and thick, then colour it.",
+      "Pipe an outline on each cookie. Loosen the rest of the icing with a few drops of water and fill the middle. Leave for several hours to set."
+    ],
+    "colours": [
+      "#f5c9d8",
+      "#fff6ec",
+      "#ff9fb8",
+      "#8fc7e8"
+    ]
+  },
+  {
+    "id": "vanilla-cupcakes",
+    "name": "Vanilla cupcakes",
+    "cuisine": "Western",
+    "style": "British",
+    "dish": "Bakes",
+    "meal": "Dessert",
+    "dessert": "Cakes",
+    "prep": 30,
+    "cook": 18,
+    "serves": 12,
+    "makes": true,
+    "video": "",
+    "note": "Sample recipe, not test-baked yet. Temperatures are for a conventional oven.",
+    "skills": [
+      "cream",
+      "buttercream",
+      "piping"
+    ],
+    "ingredients": [
+      "110 g soft butter",
+      "110 g caster sugar",
+      "2 eggs",
+      "1 tsp vanilla extract",
+      "110 g self-raising flour",
+      "1 tbsp milk",
+      "150 g soft butter for the icing",
+      "300 g icing sugar"
+    ],
+    "steps": [
+      "Heat the oven to 180°C and line a 12-hole tin with paper cases.",
+      "Cream the first butter with the caster sugar until fluffy, then beat in the eggs one at a time and add the vanilla.",
+      "Fold in the flour and milk, then divide between the cases.",
+      "Bake for 15 to 18 minutes, until a skewer comes out clean. Cool completely.",
+      "Beat the icing butter until very soft, add the icing sugar in two batches, and pipe onto the cupcakes."
+    ],
+    "colours": [
+      "#c9d8ff",
+      "#f6d98f",
+      "#fff3f6",
+      "#ff9fb8"
+    ]
+  },
+  {
+    "id": "victoria-sponge",
+    "name": "Victoria sponge",
+    "cuisine": "Western",
+    "style": "British",
+    "dish": "Bakes",
+    "meal": "Dessert",
+    "dessert": "Cakes",
+    "prep": 30,
+    "cook": 20,
+    "serves": 10,
+    "video": "",
+    "note": "Sample recipe, not test-baked yet. Temperatures are for a conventional oven.",
+    "skills": [
+      "cream",
+      "fold",
+      "buttercream",
+      "layer"
+    ],
+    "ingredients": [
+      "200 g soft butter",
+      "200 g caster sugar",
+      "4 eggs",
+      "200 g self-raising flour",
+      "1 tsp baking powder",
+      "2 tbsp milk",
+      "100 g soft butter for the filling",
+      "140 g icing sugar",
+      "100 g strawberry jam"
+    ],
+    "steps": [
+      "Heat the oven to 190°C. Grease and line two 20 cm round tins.",
+      "Cream the first butter with the caster sugar, then beat in the eggs a little at a time.",
+      "Fold in the flour, baking powder and milk. Divide between the tins and level the tops.",
+      "Bake for about 20 minutes, until golden and springy. Cool completely on a rack.",
+      "Beat the filling butter with the icing sugar. Spread one cake with buttercream and jam, then place the other on top."
+    ],
+    "colours": [
+      "#ffb59e",
+      "#f2cf6b",
+      "#d8432b",
+      "#fff6df"
+    ]
+  },
+  {
+    "id": "pandan-chiffon-cake",
+    "name": "Pandan chiffon cake",
+    "cuisine": "Other Asian",
+    "style": "Singaporean",
+    "dish": "Bakes",
+    "meal": "Dessert",
+    "dessert": "Cakes",
+    "prep": 30,
+    "cook": 45,
+    "serves": 10,
+    "video": "",
+    "note": "Sample recipe, not test-baked yet. Temperatures are for a conventional oven.",
+    "skills": [
+      "whisk",
+      "fold"
+    ],
+    "ingredients": [
+      "5 eggs, separated",
+      "100 g caster sugar",
+      "70 ml coconut milk",
+      "30 ml pandan juice",
+      "50 ml neutral oil",
+      "100 g cake flour",
+      "1 tsp baking powder"
+    ],
+    "steps": [
+      "Heat the oven to 165°C. Leave a 20 cm tube tin ungreased so the cake can climb the sides.",
+      "Mix the egg yolks with a third of the sugar, then the coconut milk, pandan juice and oil. Sift in the flour and baking powder and stir until smooth.",
+      "Whisk the egg whites until foamy. Add the remaining sugar slowly and whisk to firm peaks.",
+      "Fold the whites into the yolk batter in three batches. Pour into the tin.",
+      "Bake for about 45 minutes, until a skewer comes out clean. Turn the tin upside down and cool completely before removing the cake."
+    ],
+    "colours": [
+      "#b9e3c6",
+      "#a9cf6a",
+      "#d6eba6",
+      "#5f9a45"
+    ]
+  },
+  {
+    "id": "hong-kong-egg-tarts",
+    "name": "Hong Kong egg tarts",
+    "cuisine": "Chinese",
+    "style": "Cantonese",
+    "dish": "Bakes",
+    "meal": "Dessert",
+    "dessert": "Tarts and pastry",
+    "prep": 45,
+    "cook": 25,
+    "serves": 12,
+    "makes": true,
+    "video": "",
+    "note": "Sample recipe, not test-baked yet. Temperatures are for a conventional oven.",
+    "skills": [
+      "rub",
+      "roll",
+      "shortcrust",
+      "custard"
+    ],
+    "ingredients": [
+      "180 g plain flour",
+      "30 g icing sugar",
+      "90 g cold butter",
+      "1 egg yolk",
+      "1 tbsp cold water",
+      "80 g caster sugar",
+      "160 ml hot water",
+      "2 eggs",
+      "80 ml evaporated milk"
+    ],
+    "steps": [
+      "Rub the butter into the flour and icing sugar until it looks like breadcrumbs. Mix in the egg yolk and cold water to make a dough, then chill for 30 minutes.",
+      "Roll out the pastry and line 12 small tart tins. Chill while you make the custard.",
+      "Dissolve the caster sugar in the hot water and let it cool. Whisk in the eggs and evaporated milk gently, then strain.",
+      "Heat the oven to 200°C. Fill the cases about four-fifths full.",
+      "Bake for 10 minutes, lower the oven to 180°C, and bake for 12 to 15 minutes more, until the custard just wobbles."
+    ],
+    "colours": [
+      "#ffe28a",
+      "#ffc93c",
+      "#ffdf7e",
+      "#e0a458"
+    ]
+  },
+  {
+    "id": "plain-scones",
+    "name": "Plain scones",
+    "cuisine": "Western",
+    "style": "British",
+    "dish": "Bakes",
+    "meal": "Dessert",
+    "dessert": "Scones",
+    "prep": 15,
+    "cook": 12,
+    "serves": 8,
+    "makes": true,
+    "video": "",
+    "note": "Sample recipe, not test-baked yet. Temperatures are for a conventional oven.",
+    "skills": [
+      "measure",
+      "rub"
+    ],
+    "ingredients": [
+      "225 g self-raising flour",
+      "1 tsp baking powder",
+      "50 g cold butter",
+      "25 g caster sugar",
+      "130 ml milk",
+      "Jam and cream to serve"
+    ],
+    "steps": [
+      "Heat the oven to 220°C and line a tray.",
+      "Rub the butter into the flour and baking powder until it looks like breadcrumbs, then stir in the sugar.",
+      "Add the milk and bring together quickly into a soft dough.",
+      "Pat the dough about 2.5 cm thick and cut out rounds, pressing straight down without twisting.",
+      "Bake for 10 to 12 minutes, until risen and golden. Serve with jam and cream."
+    ],
+    "colours": [
+      "#f5c9b8",
+      "#efc677",
+      "#fff3dc",
+      "#d8432b"
+    ]
+  },
+  {
+    "id": "berry-pavlova",
+    "name": "Berry pavlova",
+    "cuisine": "Western",
+    "style": "Australasian",
+    "dish": "Bakes",
+    "meal": "Dessert",
+    "dessert": "Meringues",
+    "prep": 25,
+    "cook": 75,
+    "serves": 8,
+    "video": "",
+    "note": "Sample recipe, not test-baked yet. Temperatures are for a conventional oven.",
+    "skills": [
+      "whisk",
+      "fold",
+      "meringue"
+    ],
+    "ingredients": [
+      "4 egg whites",
+      "220 g caster sugar",
+      "1 tsp cornflour",
+      "1 tsp white vinegar",
+      "300 ml whipping cream",
+      "300 g mixed berries"
+    ],
+    "steps": [
+      "Heat the oven to 120°C. Draw a 20 cm circle on baking paper and turn the paper over on a tray.",
+      "Whisk the egg whites to soft peaks. Add the sugar a spoonful at a time, whisking until thick and glossy.",
+      "Fold in the cornflour and vinegar. Shape into a round with a dip in the middle.",
+      "Bake for about 75 minutes, until crisp outside. Turn the oven off and leave the meringue inside to cool.",
+      "Whip the cream to soft peaks. Top the meringue with cream and berries just before serving."
+    ],
+    "colours": [
+      "#e7c6f2",
+      "#fffaf3",
+      "#d8324f",
+      "#5a6fc0"
+    ]
+  },
+  {
+    "id": "french-macarons",
+    "name": "French macarons",
+    "cuisine": "Western",
+    "style": "French",
+    "dish": "Bakes",
+    "meal": "Dessert",
+    "dessert": "Meringues",
+    "prep": 75,
+    "cook": 15,
+    "serves": 20,
+    "makes": true,
+    "video": "",
+    "note": "Sample recipe, not test-baked yet. Temperatures are for a conventional oven.",
+    "skills": [
+      "fold",
+      "meringue",
+      "piping",
+      "macaron"
+    ],
+    "ingredients": [
+      "130 g ground almonds",
+      "130 g icing sugar",
+      "100 g egg whites",
+      "90 g caster sugar",
+      "Gel food colouring",
+      "100 g soft butter for the filling",
+      "200 g icing sugar for the filling"
+    ],
+    "steps": [
+      "Sift the ground almonds with the first icing sugar twice.",
+      "Whisk the egg whites to soft peaks, add the caster sugar slowly and whisk until stiff. Add the colouring.",
+      "Fold in the almond mixture until the batter falls from the spatula in a slow, thick ribbon.",
+      "Pipe 40 small rounds on lined trays. Tap the trays to remove bubbles and leave for 30 to 45 minutes, until a skin forms.",
+      "Bake at 150°C for about 15 minutes, until the tops don't slide on their feet. Cool completely.",
+      "Beat the filling butter and icing sugar, then sandwich the shells in pairs."
+    ],
+    "colours": [
+      "#c9d8ff",
+      "#f3a9c0",
+      "#ffd3df",
+      "#c98bd0"
     ]
   }
 ];

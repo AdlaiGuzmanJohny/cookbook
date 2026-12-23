@@ -132,8 +132,8 @@ function recipe(r) {
   document.title = r.name + ' | My cookbook';
   let n = r.serves;
   const label = h('span', { role: 'status' }), texts = r.ingredients.map(() => h('span', {}));
-  const draw = () => { label.textContent = 'Serves ' + n; r.ingredients.forEach((t, i) => { texts[i].textContent = scale(t, n / r.serves); }); };
-  const step = (d) => () => { n = Math.max(1, n + d); draw(); };
+  const draw = () => { label.textContent = (r.makes ? 'Makes ' : 'Serves ') + n; r.ingredients.forEach((t, i) => { texts[i].textContent = scale(t, n / r.serves); }); };
+  const step = (d) => () => { n = Math.max(r.makes ? 2 : 1, n + d); draw(); };
   draw();
   const fact = (k, v) => h('div', {}, h('dt', {}, k), h('dd', {}, v + ' min'));
   app.replaceChildren(
@@ -141,14 +141,17 @@ function recipe(r) {
       h('div', { class: 'words' }, h('a', { class: 'back', href: '#' }, 'Back to all recipes'), h('h1', { tabindex: '-1' }, r.name), h('p', {}, `${r.style}, ${r.dish.toLowerCase()}, ${r.meal.toLowerCase()}`), h('dl', { class: 'facts' }, fact('Prep', r.prep), fact('Cooking', r.cook), fact('Total', total(r)))),
       plate(r.colours))),
     h('div', { class: 'wrap body' },
-      h('section', { class: 'ings' }, h('h2', {}, 'Ingredients'), h('div', { class: 'serves' }, h('button', { type: 'button', 'aria-label': 'Fewer servings', onclick: step(-1) }, '−'), label, h('button', { type: 'button', 'aria-label': 'More servings', onclick: step(1) }, '+')), texts.map((t) => h('label', {}, h('input', { type: 'checkbox' }), t))),
-      h('div', { class: 'wide' }, videoBlock(r), h('section', {}, h('h2', {}, 'Method'), h('ol', { class: 'steps' }, r.steps.map((s) => h('li', {}, s))), r.note && h('p', { class: 'small' }, r.note)))));
+      h('section', { class: 'ings' }, h('h2', {}, 'Ingredients'), h('div', { class: 'serves' }, h('button', { type: 'button', 'aria-label': r.makes ? 'Make fewer' : 'Fewer servings', onclick: step(r.makes ? -2 : -1) }, '−'), label, h('button', { type: 'button', 'aria-label': r.makes ? 'Make more' : 'More servings', onclick: step(r.makes ? 2 : 1) }, '+')), texts.map((t) => h('label', {}, h('input', { type: 'checkbox' }), t))),
+      h('div', { class: 'wide' }, videoBlock(r), r.skills && h('section', {}, h('h2', {}, 'Skills used'), h('ul', { class: 'uses' }, r.skills.map((id) => h('li', {}, h('a', { href: '#skill-' + id }, skillById(id).name))))), h('section', {}, h('h2', {}, 'Method'), h('ol', { class: 'steps' }, r.steps.map((s) => h('li', {}, s))), r.note && h('p', { class: 'small' }, r.note)))));
 }
 
 function route(e) {
-  const r = RECIPES.find((x) => x.id === decodeURIComponent(location.hash.slice(1)));
-  if (r) recipe(r); else browse();
-  if (e) { window.scrollTo(0, 0); if (r) app.querySelector('h1').focus({ preventScroll: true }); }
+  const name = location.hash.slice(1), r = RECIPES.find((x) => x.id === name);
+  const skill = name.startsWith('skill-') && skillById(name.slice(6)), bake = name === 'baking' || skill;
+  if (r) recipe(r); else if (bake) baking(skill && skill.id); else browse();
+  for (const [id, on] of [['nav-all', !r && !bake], ['nav-baking', bake]]) document.getElementById(id).toggleAttribute('aria-current', !!on);
+  if (e) { window.scrollTo(0, 0); if (r || bake) app.querySelector('h1').focus({ preventScroll: true }); }
+  if (skill) app.querySelector('.skills').scrollIntoView();
 }
 window.addEventListener('hashchange', route);
 route();
