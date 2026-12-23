@@ -167,30 +167,35 @@ window.RECIPES = [
     "dessert": "No-bake desserts"
   },
   {
-    "id": "chicken-yam-and-goji-soup",
-    "name": "Chicken, yam and goji soup",
+    "id": "herbal-chicken-soup",
+    "name": "Herbal chicken soup",
     "cuisine": "Chinese",
     "style": "Cantonese",
     "dish": "Herbal soup",
     "meal": "Main course",
-    "prep": 15,
-    "cook": 90,
+    "prep": 20,
+    "cook": 120,
     "serves": 4,
-    "video": "",
-    "note": "",
+    "video": "https://www.youtube.com/watch?v=iKMo3AsI9eQ",
+    "note": "Adapted from a video by Beauty Within, which simmers the soup for 1 to 3 hours. It gives no servings and few amounts, so the servings, times and most amounts are estimates. If you are pregnant, take medicine or have a health condition, check with a doctor before adding medicinal herbs.",
     "ingredients": [
-      "600 g chicken pieces",
-      "30 g dried Chinese yam",
+      "1 whole chicken, black silkie or regular",
+      "5 slices ginger",
+      "1 tbsp cooking wine (optional)",
+      "8 dried jujubes (red dates)",
+      "1 tbsp dried longan",
       "2 tbsp goji berries",
-      "6 red dates",
-      "15 g ginger",
-      "1500 ml water"
+      "Water to cover",
+      "Salt to taste",
+      "Optional extras: American ginseng, codonopsis root, angelica root, Chinese yam, astragalus root or dried shiitake"
     ],
     "steps": [
-      "Blanch the chicken for 3 minutes, then rinse it.",
-      "Rinse the dried yam, goji berries and red dates.",
-      "Simmer everything except the goji berries for 80 minutes.",
-      "Add the goji berries, simmer for 10 minutes and season with salt."
+      "Rinse the jujubes and soak them while you prepare the chicken. Remove any giblets from inside the chicken.",
+      "Put the chicken in a pot and cover it with cold water. Add 3 slices of ginger and the cooking wine, bring to the boil, and skim off the foam for 5 to 10 minutes.",
+      "Pour the water away and rinse the chicken in cold water. Clean the pot.",
+      "Return the chicken to the pot and cover it with fresh water by 3 to 5 cm. Add the remaining ginger, the jujubes, the longan and any extras.",
+      "Bring to the boil, then simmer on low heat for 1 to 3 hours, until the chicken is cooked through and tender. Top up the water if needed.",
+      "Add the goji berries for the last 15 to 20 minutes. Season with salt and serve."
     ],
     "colours": [
       "#ffd9a0",
