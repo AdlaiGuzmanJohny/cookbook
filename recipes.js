@@ -556,18 +556,19 @@ window.RECIPES = [
   },
   {
     "id": "iced-sugar-cookies",
-    "name": "Iced sugar cookies",
+    "name": "Sugar cookies",
     "cuisine": "Western",
     "style": "American",
     "dish": "Bakes",
     "meal": "Dessert",
     "dessert": "Cookies",
-    "prep": 60,
+    "prep": 30,
+    "rest": 120,
     "cook": 10,
-    "serves": 20,
+    "serves": 36,
     "makes": true,
-    "video": "",
-    "note": "Sample recipe, not test-baked yet. Temperatures are for a conventional oven.",
+    "video": "https://www.youtube.com/watch?v=1_DSAwhNznc",
+    "note": "Cookies adapted from Preppy Kitchen, using the recipe page linked from the video. That page gives no icing amounts, so the royal icing here is a separate estimate. Cooking time is for one tray. Temperatures are for a conventional oven.",
     "skills": [
       "cream",
       "roll",
@@ -576,29 +577,84 @@ window.RECIPES = [
       "decorate"
     ],
     "ingredients": [
-      "115 g soft butter",
-      "100 g caster sugar",
-      "1 egg",
-      "1 tsp vanilla extract",
-      "220 g plain flour",
-      "1/4 tsp salt",
-      "200 g icing sugar",
-      "30 g pasteurised egg white",
-      "Food colouring"
+      "480 g plain flour",
+      "3/4 tsp salt",
+      "3/4 tsp baking powder",
+      "227 g soft unsalted butter",
+      "200 g caster or granulated sugar",
+      "2 eggs, at room temperature",
+      "2 tsp vanilla extract",
+      "300 g icing sugar, for royal icing (optional)",
+      "45 g pasteurised egg white, for royal icing (optional)",
+      "Food colouring (optional)"
     ],
     "steps": [
-      "Cream the butter and caster sugar, then beat in the egg and vanilla.",
-      "Mix in the flour and salt to make a dough. Flatten it, wrap it and chill for 30 minutes.",
-      "Heat the oven to 175°C. Roll the dough 5 mm thick and cut out shapes.",
-      "Bake for about 10 minutes, until the edges just start to colour. Cool completely.",
-      "Whisk the icing sugar into the egg white until smooth and thick, then colour it.",
-      "Pipe an outline on each cookie. Loosen the rest of the icing with a few drops of water and fill the middle. Leave for several hours to set."
+      "Sift the flour, salt and baking powder together.",
+      "Beat the butter and sugar for about 2 minutes, until light and fluffy. Beat in the eggs one at a time, then the vanilla.",
+      "Mix in the flour mixture gradually. Split the dough into two discs, wrap them and chill for 2 hours, or up to 2 days.",
+      "Heat the oven to 190°C. Roll the dough about 6 mm thick on a lightly floured surface and cut out shapes. Re-roll the scraps.",
+      "Place the shapes 2.5 cm apart on lined trays. Bake one tray at a time for 10 to 12 minutes, until the bottom edges start to brown.",
+      "Cool for a few minutes on the tray, then completely on a rack.",
+      "To decorate, whisk the icing sugar into the egg white until smooth and thick, then colour it. Pipe outlines, thin the rest with drops of water to fill the middles, and leave for several hours to set."
     ],
     "colours": [
       "#f5c9d8",
       "#fff6ec",
       "#ff9fb8",
       "#8fc7e8"
+    ]
+  },
+  {
+    "id": "gingerbread-cookies",
+    "name": "Gingerbread cookies",
+    "cuisine": "Western",
+    "style": "American",
+    "dish": "Bakes",
+    "meal": "Dessert",
+    "dessert": "Cookies",
+    "prep": 30,
+    "rest": 240,
+    "cook": 20,
+    "serves": 14,
+    "makes": true,
+    "video": "https://www.youtube.com/watch?v=SjtvJYJkHeI",
+    "note": "Adapted from Preppy Kitchen, using the recipe page linked from the video. Makes 14 with 8 to 10 cm cutters, or about 20 with smaller ones. For icing amounts, see the Sugar cookies recipe. Temperatures are for a conventional oven.",
+    "skills": [
+      "cream",
+      "roll",
+      "piping",
+      "royal",
+      "decorate"
+    ],
+    "ingredients": [
+      "360 g plain flour",
+      "1 tsp baking soda",
+      "1/4 tsp salt",
+      "2 tsp ground ginger",
+      "1 tsp ground cinnamon",
+      "1/4 tsp ground cloves",
+      "1/4 tsp ground nutmeg",
+      "170 g soft unsalted butter",
+      "165 g light brown sugar",
+      "120 ml unsulphured molasses",
+      "1 egg, at room temperature",
+      "1 tsp vanilla extract",
+      "Royal icing and sprinkles to decorate"
+    ],
+    "steps": [
+      "Whisk the flour, baking soda, salt and spices together.",
+      "Beat the butter, brown sugar and molasses for 3 to 5 minutes, until fluffy. Mix in the egg and vanilla.",
+      "Mix in the flour mixture on low speed until a dough forms. Split it into two discs, wrap them and chill for about 4 hours, or overnight.",
+      "Heat the oven to 175°C and line two trays. Roll one disc at a time about 6 mm thick on a lightly floured surface. If it cracks, let it rest for 5 to 10 minutes.",
+      "Dip the cutters in flour, cut out shapes and place them 2.5 cm apart. Re-roll the scraps once.",
+      "Bake one tray at a time for about 10 minutes. Rest briefly on the tray, then cool completely on a rack.",
+      "Pipe on the icing and add sprinkles while it is wet. Leave for 1 to 2 hours to dry."
+    ],
+    "colours": [
+      "#b9e3c6",
+      "#a8642f",
+      "#fff6ec",
+      "#d8432b"
     ]
   },
   {

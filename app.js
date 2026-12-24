@@ -34,7 +34,8 @@ function plate([, food, top, herb]) {
     c(78, 82, 17, top), c(118, 76, 14, herb), c(126, 112, 18, top), c(88, 122, 15, herb), c(104, 98, 11, top));
 }
 
-const total = (r) => r.prep + r.cook;
+const total = (r) => r.prep + (r.rest || 0) + r.cook;
+const time = (n) => n < 90 ? n + ' min' : Math.floor(n / 60) + ' h' + (n % 60 ? ' ' + n % 60 + ' min' : '');
 const uniq = (key, list = RECIPES) => [...new Set(list.map((r) => r[key]))];
 const values = (key, list) => key === 'meal' ? MEALS.filter((m) => list.some((r) => r.meal === m)) : uniq(key, list);
 
@@ -125,7 +126,7 @@ function update(focus) {
 function card(r) {
   return h('li', {}, h('a', { class: 'card', href: '#' + r.id },
     h('div', { class: 'cloth', style: 'background:' + r.colours[0] }, plate(r.colours)),
-    h('div', { class: 'info' }, h('h3', {}, r.name), h('p', {}, `${r.style}, ${r.dish.toLowerCase()}`), h('p', { class: 'time' }, `${total(r)} min total, ${r.prep} min prep`))));
+    h('div', { class: 'info' }, h('h3', {}, r.name), h('p', {}, `${r.style}, ${r.dish.toLowerCase()}`), h('p', { class: 'time' }, `${time(total(r))} total, ${time(r.prep)} prep`))));
 }
 
 function recipe(r) {
@@ -135,10 +136,10 @@ function recipe(r) {
   const draw = () => { label.textContent = (r.makes ? 'Makes ' : 'Serves ') + n; r.ingredients.forEach((t, i) => { texts[i].textContent = scale(t, n / r.serves); }); };
   const step = (d) => () => { n = Math.max(r.makes ? 2 : 1, n + d); draw(); };
   draw();
-  const fact = (k, v) => h('div', {}, h('dt', {}, k), h('dd', {}, v + ' min'));
+  const fact = (k, v) => h('div', {}, h('dt', {}, k), h('dd', {}, time(v)));
   app.replaceChildren(
     h('section', { class: 'hero', style: 'background:' + r.colours[0] }, h('div', { class: 'wrap' },
-      h('div', { class: 'words' }, h('a', { class: 'back', href: '#' }, 'Back to all recipes'), h('h1', { tabindex: '-1' }, r.name), h('p', {}, `${r.style}, ${r.dish.toLowerCase()}, ${r.meal.toLowerCase()}`), h('dl', { class: 'facts' }, fact('Prep', r.prep), fact('Cooking', r.cook), fact('Total', total(r)))),
+      h('div', { class: 'words' }, h('a', { class: 'back', href: '#' }, 'Back to all recipes'), h('h1', { tabindex: '-1' }, r.name), h('p', {}, `${r.style}, ${r.dish.toLowerCase()}, ${r.meal.toLowerCase()}`), h('dl', { class: 'facts' }, fact('Prep', r.prep), r.rest && fact('Chilling', r.rest), fact('Cooking', r.cook), fact('Total', total(r)))),
       plate(r.colours))),
     h('div', { class: 'wrap body' },
       h('section', { class: 'ings' }, h('h2', {}, 'Ingredients'), h('div', { class: 'serves' }, h('button', { type: 'button', 'aria-label': r.makes ? 'Make fewer' : 'Fewer servings', onclick: step(r.makes ? -2 : -1) }, '−'), label, h('button', { type: 'button', 'aria-label': r.makes ? 'Make more' : 'More servings', onclick: step(r.makes ? 2 : 1) }, '+')), texts.map((t) => h('label', {}, h('input', { type: 'checkbox' }), t))),

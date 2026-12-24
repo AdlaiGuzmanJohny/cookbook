@@ -3,6 +3,7 @@
 A static website: no build step and no server code. Upload this folder to any static host.
 
 - `recipes.js` holds every recipe. Copy a block to add one, and give it a unique `id`.
+- Times are in minutes. `rest` is optional, for chilling time, and counts towards the total.
 - `video` takes a YouTube link, or a file in this folder such as `videos/soup.mp4`.
 - `baking.js` holds the baking skills and draws the skill tree. A recipe joins it by listing `skills`, and shows on the Baking page if it has a `dessert` type.
 - After changing a file, raise the `?v=` number in `index.html` so browsers fetch the new copy.
