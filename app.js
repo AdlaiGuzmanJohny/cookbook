@@ -26,6 +26,14 @@ function svg(tag, attrs, ...kids) {
   return el;
 }
 
+// The recipe's own drawing, or a plain plate in its colours if it has none yet.
+function picture(r) {
+  if (!Object.hasOwn(DRAWINGS, r.id)) return plate(r.colours);
+  const el = svg('svg', { viewBox: '0 0 200 200', 'aria-hidden': 'true' });
+  el.innerHTML = DRAWINGS[r.id];
+  return el;
+}
+
 function plate([, food, top, herb]) {
   const c = (cx, cy, r, fill) => svg('circle', { cx, cy, r, fill });
   return svg('svg', { viewBox: '0 0 200 200', 'aria-hidden': 'true' },
@@ -125,7 +133,7 @@ function update(focus) {
 
 function card(r) {
   return h('li', {}, h('a', { class: 'card', href: '#' + r.id },
-    h('div', { class: 'cloth', style: 'background:' + r.colours[0] }, plate(r.colours)),
+    h('div', { class: 'cloth', style: 'background:' + r.colours[0] }, picture(r)),
     h('div', { class: 'info' }, h('h3', {}, r.name), h('p', {}, `${r.style}, ${r.dish.toLowerCase()}`), h('p', { class: 'time' }, `${time(total(r))} total, ${time(r.prep)} prep`))));
 }
 
@@ -140,7 +148,7 @@ function recipe(r) {
   app.replaceChildren(
     h('section', { class: 'hero', style: 'background:' + r.colours[0] }, h('div', { class: 'wrap' },
       h('div', { class: 'words' }, h('a', { class: 'back', href: '#' }, 'Back to all recipes'), h('h1', { tabindex: '-1' }, r.name), h('p', {}, `${r.style}, ${r.dish.toLowerCase()}, ${r.meal.toLowerCase()}`), h('dl', { class: 'facts' }, fact('Prep', r.prep), r.rest && fact('Chilling', r.rest), fact('Cooking', r.cook), fact('Total', total(r)))),
-      plate(r.colours))),
+      picture(r))),
     h('div', { class: 'wrap body' },
       h('section', { class: 'ings' }, h('h2', {}, 'Ingredients'), h('div', { class: 'serves' }, h('button', { type: 'button', 'aria-label': r.makes ? 'Make fewer' : 'Fewer servings', onclick: step(r.makes ? -2 : -1) }, '−'), label, h('button', { type: 'button', 'aria-label': r.makes ? 'Make more' : 'More servings', onclick: step(r.makes ? 2 : 1) }, '+')), texts.map((t) => h('label', {}, h('input', { type: 'checkbox' }), t))),
       h('div', { class: 'wide' }, videoBlock(r), r.skills && h('section', {}, h('h2', {}, 'Skills used'), h('ul', { class: 'uses' }, r.skills.map((id) => h('li', {}, h('a', { href: '#skill-' + id }, skillById(id).name))))), h('section', {}, h('h2', {}, 'Method'), h('ol', { class: 'steps' }, r.steps.map((s) => h('li', {}, s))), r.note && h('p', { class: 'small' }, r.note)))));
