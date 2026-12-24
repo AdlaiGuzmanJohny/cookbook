@@ -28,7 +28,7 @@ function svg(tag, attrs, ...kids) {
 
 // The recipe's own drawing, or a plain plate in its colours if it has none yet.
 function picture(r) {
-  if (!Object.hasOwn(DRAWINGS, r.id)) return plate(r.colours);
+  if (typeof DRAWINGS === 'undefined' || !Object.hasOwn(DRAWINGS, r.id)) return plate(r.colours);
   const el = svg('svg', { viewBox: '0 0 200 200', 'aria-hidden': 'true' });
   el.innerHTML = DRAWINGS[r.id];
   return el;
@@ -164,3 +164,19 @@ function route(e) {
 }
 window.addEventListener('hashchange', route);
 route();
+
+// Browsers can keep an old copy of this page for a while. When the page opens, or someone comes back
+// to its tab, compare it with the site and reload once if a newer version has been published.
+const VERSION = document.currentScript.src.split('?v=')[1];
+async function checkForUpdate() {
+  if (document.hidden || document.querySelector('iframe')) return; // don't interrupt a video
+  try {
+    const page = await (await fetch(location.pathname, { cache: 'no-store' })).text();
+    const latest = (page.match(/app\.js\?v=(\d+)/) || [])[1];
+    if (!latest || latest === VERSION || sessionStorage.getItem('reloaded-for') === latest) return;
+    sessionStorage.setItem('reloaded-for', latest);
+    location.reload();
+  } catch { /* offline or storage blocked: keep showing this copy */ }
+}
+checkForUpdate();
+document.addEventListener('visibilitychange', checkForUpdate);
