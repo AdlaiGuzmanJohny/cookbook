@@ -151,7 +151,7 @@ function recipe(r) {
       picture(r))),
     h('div', { class: 'wrap body' },
       h('section', { class: 'ings' }, h('h2', {}, 'Ingredients'), h('div', { class: 'serves' }, h('button', { type: 'button', 'aria-label': r.makes ? 'Make fewer' : 'Fewer servings', onclick: step(r.makes ? -2 : -1) }, '−'), label, h('button', { type: 'button', 'aria-label': r.makes ? 'Make more' : 'More servings', onclick: step(r.makes ? 2 : 1) }, '+')), texts.map((t) => h('label', {}, h('input', { type: 'checkbox' }), t))),
-      h('div', { class: 'wide' }, videoBlock(r), r.skills && h('section', {}, h('h2', {}, 'Skills used'), h('ul', { class: 'uses' }, r.skills.map((id) => h('li', {}, h('a', { href: '#skill-' + id }, skillById(id).name))))), h('section', {}, h('h2', {}, 'Method'), h('ol', { class: 'steps' }, r.steps.map((s) => h('li', {}, s))), r.note && h('p', { class: 'small' }, r.note)))));
+      h('div', { class: 'wide' }, videoBlock(r), r.skills && h('section', {}, h('h2', {}, 'Skills used'), h('ul', { class: 'uses' }, r.skills.map((id) => h('li', {}, h('a', { href: '#skill-' + id }, skillById(id).name))))), h('section', {}, h('h2', {}, 'Method'), h('ol', { class: 'steps' }, r.steps.map((s) => h('li', {}, s))), r.note && h('p', { class: 'small' }, r.note), /^https:\/\//i.test(r.source) && h('p', { class: 'small' }, h('a', { href: r.source, target: '_blank', rel: 'noopener' }, 'See the original recipe'))))));
 }
 
 function route(e) {

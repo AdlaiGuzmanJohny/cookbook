@@ -205,6 +205,46 @@ window.RECIPES = [
     ]
   },
   {
+    "id": "pumpkin-pork-rib-soup",
+    "name": "Pumpkin and pork rib soup",
+    "cuisine": "Chinese",
+    "style": "Cantonese",
+    "dish": "Soup",
+    "meal": "Main course",
+    "prep": 30,
+    "cook": 60,
+    "serves": 4,
+    "video": "",
+    "source": "https://yingchen.life/2019/09/27/autumn-soup-pumpkin-soup-in-chinese-soup-style/",
+    "note": "Adapted from a recipe on Ying Chen Blog, which serves 3 to 4 and takes 1 h 30 min in total.",
+    "ingredients": [
+      "500 g pumpkin, skin on",
+      "500 g lean pork ribs",
+      "1 sweetcorn cob",
+      "150 g green radish",
+      "150 g carrot",
+      "4 dried red dates",
+      "2 dried figs (optional)",
+      "1500 ml water",
+      "Salt to taste",
+      "Light soy sauce and sesame oil, for dipping the ribs (optional)"
+    ],
+    "steps": [
+      "Wash the pumpkin and scoop out the seeds. Leave the skin on, because it softens as it cooks, and cut the flesh into large chunks.",
+      "Peel the carrot and green radish and cut them into chunks. Cut the corn into rounds, and separate the ribs if they are joined.",
+      "Bring a pot of water to the boil and add the ribs. When it boils again, drain and rinse them. This keeps the soup clear.",
+      "Put everything except the salt in a large pot, including the water. Cover and bring to the boil over high heat.",
+      "Turn the heat to medium-low and simmer for 1 hour, until the ribs are cooked through and tender.",
+      "Season with a little salt. Serve with rice or noodles, with soy sauce and sesame oil on the side for the ribs."
+    ],
+    "colours": [
+      "#b9e4c9",
+      "#f0c05a",
+      "#f39a35",
+      "#5f9a45"
+    ]
+  },
+  {
     "id": "herbal-bak-kut-teh",
     "name": "Herbal bak kut teh",
     "cuisine": "Chinese",
